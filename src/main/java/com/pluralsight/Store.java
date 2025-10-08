@@ -43,9 +43,9 @@ public class Store {
                 case 3:
                     System.out.println("Enter the Prices");
                     System.out.print("Lowest:  ");
-                    float lowest = scanner.nextFloat();
+                    double lowest = scanner.nextDouble();
                     System.out.print("Highest: ");
-                    float highest = scanner.nextFloat();
+                    double highest = scanner.nextDouble();
                     priceRange(lowest,highest);
 
                     break;
@@ -62,7 +62,7 @@ public class Store {
 
                     System.out.print("Price: ");
 
-                    float price = scanner.nextFloat();
+                    float price = scanner.nextFloat() ;
 
 
                     addProduct(id,name,price);
@@ -136,7 +136,7 @@ public class Store {
         }
     }
 
-    public static void priceRange(float lowestPrice, float highestPrice){
+    public static void priceRange(double lowestPrice, double highestPrice){
         ArrayList<Product> inventory = getInventory();
         Collections.sort(inventory, Comparator.comparing(Product::getName));
         for (int i = 0; i < inventory.size(); i++) {
