@@ -55,11 +55,15 @@ public class Store {
                     System.out.println("Enter in the new Product details in order");
                     System.out.print("Id: ");
                     int id = scanner.nextInt();
-                    System.out.print("Name: ");
-                    String name = scanner.next();
                     scanner.nextLine();
+
+                    System.out.print("Name: ");
+                    String name = scanner.nextLine();
+
                     System.out.print("Price: ");
+
                     float price = scanner.nextFloat();
+
 
                     addProduct(id,name,price);
 
